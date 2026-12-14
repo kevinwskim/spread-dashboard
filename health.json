@@ -1,0 +1,111 @@
+{
+  "status": "OK",
+  "last_run": "2026-12-14 10:15 GMT",
+  "last_success": "2026-12-14 10:15 GMT",
+  "sources": [
+    "yahoo"
+  ],
+  "failed_fetches": [],
+  "pairs": {
+    "WTI_BRENT": {
+      "date": "2026-12-14",
+      "z": 0.9264188374248035,
+      "state": "FLAT",
+      "days": 0,
+      "action": "NO TRADE \u2013 WAIT",
+      "certainty": "MEDIUM",
+      "risk": "MEDIUM",
+      "failed": false
+    },
+    "XOM_CVX": {
+      "date": "2026-12-11",
+      "z": -1.1353440180056895,
+      "state": "LONG_SPREAD",
+      "days": 13,
+      "action": "HOLD LONG XOM / SHORT CVX",
+      "certainty": "LOW",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "V_MA": {
+      "date": "2026-12-11",
+      "z": -0.19876185818189746,
+      "state": "FLAT",
+      "days": 0,
+      "action": "NO TRADE \u2013 WAIT",
+      "certainty": "MEDIUM",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "RIO_BHP": {
+      "date": "2026-12-14",
+      "z": -0.6659225035279996,
+      "state": "FLAT",
+      "days": 0,
+      "action": "NO TRADE \u2013 WAIT",
+      "certainty": "LOW",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "HD_LOW": {
+      "date": "2026-12-11",
+      "z": 0.7041267456385467,
+      "state": "FLAT",
+      "days": 0,
+      "action": "NO TRADE \u2013 WAIT",
+      "certainty": "LOW",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "KO_PEP": {
+      "date": "2026-12-11",
+      "z": 0.25397473368255785,
+      "state": "FLAT",
+      "days": 0,
+      "action": "NO TRADE \u2013 WAIT",
+      "certainty": "LOW",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "GOLD_SILVER": {
+      "date": "2026-12-14",
+      "z": 0.8491411075168581,
+      "state": "FLAT",
+      "days": 0,
+      "action": "NO TRADE \u2013 WAIT",
+      "certainty": "LOW",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "SHEL_BP": {
+      "date": "2026-12-14",
+      "z": 1.1321232023682546,
+      "state": "SHORT_SPREAD",
+      "days": 4,
+      "action": "HOLD SHORT SHEL / LONG BP",
+      "certainty": "MEDIUM",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "LLOY_NWG": {
+      "date": "2026-12-14",
+      "z": -2.6424543282731854,
+      "state": "LONG_SPREAD",
+      "days": 2,
+      "action": "HOLD LONG LLOY / SHORT NWG",
+      "certainty": "LOW",
+      "risk": "HIGH",
+      "failed": false
+    },
+    "AUD_NZD": {
+      "date": "2026-12-14",
+      "z": -1.9624152042325356,
+      "state": "LONG_SPREAD",
+      "days": 22,
+      "action": "HOLD LONG AUD / SHORT NZD",
+      "certainty": "LOW",
+      "risk": "MEDIUM",
+      "failed": false
+    }
+  }
+}
