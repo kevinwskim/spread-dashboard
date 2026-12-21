@@ -1,7 +1,7 @@
 {
   "status": "OK",
-  "last_run": "2026-12-21 12:14 GMT",
-  "last_success": "2026-12-21 12:14 GMT",
+  "last_run": "2026-12-21 13:11 GMT",
+  "last_success": "2026-12-21 13:11 GMT",
   "sources": [
     "yahoo"
   ],
@@ -9,7 +9,7 @@
   "pairs": {
     "WTI_BRENT": {
       "date": "2026-12-21",
-      "z": 0.673000196962367,
+      "z": 0.6638862031419803,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -19,7 +19,7 @@
     },
     "XOM_CVX": {
       "date": "2026-12-18",
-      "z": -0.9039120316575646,
+      "z": -0.9039120136232501,
       "state": "LONG_SPREAD",
       "days": 18,
       "action": "HOLD LONG XOM / SHORT CVX",
@@ -29,7 +29,7 @@
     },
     "V_MA": {
       "date": "2026-12-18",
-      "z": 0.6448507947752599,
+      "z": 0.6448511128533525,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -39,7 +39,7 @@
     },
     "RIO_BHP": {
       "date": "2026-12-21",
-      "z": -0.8190193422831749,
+      "z": -0.8483876170732709,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -49,7 +49,7 @@
     },
     "HD_LOW": {
       "date": "2026-12-18",
-      "z": 0.1275134081607576,
+      "z": 0.1275134014339682,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -59,7 +59,7 @@
     },
     "KO_PEP": {
       "date": "2026-12-18",
-      "z": 0.38497109326067847,
+      "z": 0.3849711272513024,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -69,7 +69,7 @@
     },
     "GOLD_SILVER": {
       "date": "2026-12-21",
-      "z": -0.41700275875634857,
+      "z": -0.3377587320241134,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -79,7 +79,7 @@
     },
     "SHEL_BP": {
       "date": "2026-12-21",
-      "z": 1.863855998685428,
+      "z": 1.7443478860892934,
       "state": "SHORT_SPREAD",
       "days": 9,
       "action": "HOLD SHORT SHEL / LONG BP",
@@ -89,7 +89,7 @@
     },
     "LLOY_NWG": {
       "date": "2026-12-21",
-      "z": -1.598005116418277,
+      "z": -1.662115442676592,
       "state": "LONG_SPREAD",
       "days": 3,
       "action": "HOLD LONG LLOY / SHORT NWG",
@@ -99,7 +99,7 @@
     },
     "AUD_NZD": {
       "date": "2026-12-21",
-      "z": -1.5939319142926596,
+      "z": -1.5980282649241793,
       "state": "LONG_SPREAD",
       "days": 27,
       "action": "HOLD LONG AUD / SHORT NZD",
@@ -109,7 +109,7 @@
     },
     "MCO_SPGI": {
       "date": "2026-12-18",
-      "z": -2.034986945338596,
+      "z": -2.034986948957618,
       "state": "LONG_SPREAD",
       "days": 19,
       "action": "HOLD LONG MCO / SHORT SPGI",
@@ -119,7 +119,7 @@
     },
     "LAND_BLND": {
       "date": "2026-12-21",
-      "z": 1.4145976498492718,
+      "z": 1.3235439320945814,
       "state": "LONG_SPREAD",
       "days": 14,
       "action": "HOLD LONG LAND / SHORT BLND",
@@ -129,7 +129,7 @@
     },
     "LEN_LENB": {
       "date": "2026-12-18",
-      "z": 3.4303664517167602,
+      "z": 3.430366499135801,
       "state": "SHORT_SPREAD",
       "days": 6,
       "action": "HOLD SHORT LEN / LONG LEN-B",
