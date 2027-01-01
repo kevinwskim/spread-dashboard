@@ -1,7 +1,7 @@
 {
   "status": "OK",
-  "last_run": "2027-01-01 15:16 GMT",
-  "last_success": "2027-01-01 15:16 GMT",
+  "last_run": "2027-01-01 16:17 GMT",
+  "last_success": "2027-01-01 16:17 GMT",
   "sources": [
     "yahoo"
   ],
@@ -19,7 +19,7 @@
     },
     "XOM_CVX": {
       "date": "2026-12-31",
-      "z": -0.9981124046895162,
+      "z": -0.9981123735509091,
       "state": "LONG_SPREAD",
       "days": 26,
       "action": "HOLD LONG XOM / SHORT CVX",
@@ -29,7 +29,7 @@
     },
     "V_MA": {
       "date": "2026-12-31",
-      "z": 0.6844935837423916,
+      "z": 0.6844936709636968,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -49,7 +49,7 @@
     },
     "HD_LOW": {
       "date": "2026-12-31",
-      "z": -1.3203660788158649,
+      "z": -1.3203659175805693,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -59,7 +59,7 @@
     },
     "KO_PEP": {
       "date": "2026-12-31",
-      "z": 0.08803540252686688,
+      "z": 0.08803537735210018,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -79,7 +79,7 @@
     },
     "SHEL_BP": {
       "date": "2026-12-31",
-      "z": 1.3864022961179854,
+      "z": 1.386402306368662,
       "state": "SHORT_SPREAD",
       "days": 15,
       "action": "HOLD SHORT SHEL / LONG BP",
@@ -109,7 +109,7 @@
     },
     "MCO_SPGI": {
       "date": "2026-12-31",
-      "z": -1.6840384445434489,
+      "z": -1.6840384447370447,
       "state": "LONG_SPREAD",
       "days": 27,
       "action": "HOLD LONG MCO / SHORT SPGI",
@@ -119,7 +119,7 @@
     },
     "LAND_BLND": {
       "date": "2026-12-31",
-      "z": 1.3170547476471581,
+      "z": 1.3170547366381968,
       "state": "LONG_SPREAD",
       "days": 20,
       "action": "HOLD LONG LAND / SHORT BLND",
@@ -129,7 +129,7 @@
     },
     "LEN_LENB": {
       "date": "2026-12-31",
-      "z": 2.2341536862308193,
+      "z": 2.2341536922841407,
       "state": "SHORT_SPREAD",
       "days": 14,
       "action": "HOLD SHORT LEN / LONG LEN-B",
