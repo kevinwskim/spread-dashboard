@@ -1,7 +1,7 @@
 {
   "status": "OK",
-  "last_run": "2027-01-01 17:11 GMT",
-  "last_success": "2027-01-01 17:11 GMT",
+  "last_run": "2027-01-01 18:11 GMT",
+  "last_success": "2027-01-01 18:11 GMT",
   "sources": [
     "yahoo"
   ],
@@ -19,7 +19,7 @@
     },
     "XOM_CVX": {
       "date": "2026-12-31",
-      "z": -0.9981124002910022,
+      "z": -0.9981123976229568,
       "state": "LONG_SPREAD",
       "days": 26,
       "action": "HOLD LONG XOM / SHORT CVX",
@@ -29,7 +29,7 @@
     },
     "V_MA": {
       "date": "2026-12-31",
-      "z": 0.6844934833016515,
+      "z": 0.684493486594356,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -39,7 +39,7 @@
     },
     "RIO_BHP": {
       "date": "2026-12-31",
-      "z": -0.8502577206833032,
+      "z": -0.8502577314923474,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -49,7 +49,7 @@
     },
     "HD_LOW": {
       "date": "2026-12-31",
-      "z": -1.3203659616309031,
+      "z": -1.3203661697819735,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -59,7 +59,7 @@
     },
     "KO_PEP": {
       "date": "2026-12-31",
-      "z": 0.08803538231035994,
+      "z": 0.08803542098130664,
       "state": "FLAT",
       "days": 0,
       "action": "NO TRADE \u2013 WAIT",
@@ -79,7 +79,7 @@
     },
     "SHEL_BP": {
       "date": "2026-12-31",
-      "z": 1.3864022752416176,
+      "z": 1.3864021383314278,
       "state": "SHORT_SPREAD",
       "days": 15,
       "action": "HOLD SHORT SHEL / LONG BP",
@@ -89,7 +89,7 @@
     },
     "LLOY_NWG": {
       "date": "2026-12-31",
-      "z": -1.1530545427426888,
+      "z": -1.1530545414198021,
       "state": "LONG_SPREAD",
       "days": 9,
       "action": "HOLD LONG LLOY / SHORT NWG",
@@ -109,7 +109,7 @@
     },
     "MCO_SPGI": {
       "date": "2026-12-31",
-      "z": -1.684038428536225,
+      "z": -1.6840384458435282,
       "state": "LONG_SPREAD",
       "days": 27,
       "action": "HOLD LONG MCO / SHORT SPGI",
@@ -129,7 +129,7 @@
     },
     "LEN_LENB": {
       "date": "2026-12-31",
-      "z": 2.234153701172359,
+      "z": 2.234153681666037,
       "state": "SHORT_SPREAD",
       "days": 14,
       "action": "HOLD SHORT LEN / LONG LEN-B",
